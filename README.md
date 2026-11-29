@@ -1,5 +1,12 @@
 # Vasquez Index
 
+## Scoped research certificates — 29 November 2026
+
+- [DFM–MKC — electric EMD principal constraints](https://github.com/inaciovasquez2020/dfm-mkc-cosmology/pull/365). Exact computation checks the background and auxiliary matrix, and the paper calculation gives positive kinetic and luminal principal gradient forms for the nine nonzero-momentum polarizations.
+- [URF Core — simultaneous S3 conjugacy](https://github.com/inaciovasquez2020/urf-core/pull/623). Lean proves the count of simultaneous conjugacy orbits of actual S3 tuples for every natural length.
+
+These checks cover the linked mathematical statements. The physical origin of event sampling, viability of a complete five-dimensional action, and empirical discrimination remain open.
+
 <!-- VERIFIED_FRONTIER_TRACKING_DOOR:BEGIN -->
 
 ## Public Spine Overview
