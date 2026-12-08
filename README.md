@@ -224,3 +224,8 @@ Three scoped mathematical connections: 52 distinct audited Lean theorem declarat
 - [Cosmology–Chronos, #1392 pinned PR revision](https://github.com/inaciovasquez2020/chronos-urf-rr/blob/2ed7df1497824343fce34924501d42a220c3006f/research/certificates/cosmology_causal_projection/receipt/CausalProjection.lean): Mac 11/11 and dedicated Linux Lean CI PASS; wider integration CI pending at this dated checkpoint. Identical projected coordinates can conceal different causal comparability; strip-area algebra and optimal pointwise decision loss are verified. `Chronos.CosmologyBridge.no_perfect_visible_decoder`, `Chronos.CosmologyBridge.strip_optimal_decoder`.
 
 Only permitted standard Lean axioms were audited. These are mathematical comparisons, not physical equivalence or software dependencies. Full semigroup derivative, covariant action/Fourier derivation, continuum measure formalization, empirical validation, physical 5D detection and independent novelty remain OPEN. No repository-wide status promotion.
+
+
+## Selected public citation records — 2026-12-07
+
+The [research publications page](https://inaciovasquez2020.github.io/publications.html#public-citation-registry) and its [machine-readable registry](https://inaciovasquez2020.github.io/citation-registry.json) provide a selected public-artifact index with exact source revisions and explicit verification boundaries. Cite the relevant pinned artifact rather than an undifferentiated program. This is not a complete scholarly bibliography; no independently attributable scholarly citation was confirmed in the limited audit, and actual citation totals are unknown. Repository merges and CI do not establish peer review, novelty or unrestricted mathematical closure. No theorem status is promoted.
